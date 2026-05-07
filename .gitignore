@@ -1,0 +1,17 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.project
+.classpath
+.settings/
+.factorypath
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
