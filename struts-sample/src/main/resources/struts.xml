@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 6.0//EN"
+        "https://struts.apache.org/dtds/struts-6.0.dtd">
+<struts>
+    <constant name="struts.devMode" value="true"/>
+    <constant name="struts.ui.theme" value="simple"/>
+
+    <package name="default" namespace="/" extends="struts-default">
+
+        <!-- Custom Interceptors -->
+        <interceptors>
+            <interceptor name="authInterceptor"
+                         class="com.sample.struts.interceptor.AuthInterceptor"/>
+
+            <interceptor-stack name="securedStack">
+                <interceptor-ref name="defaultStack"/>
+                <interceptor-ref name="authInterceptor"/>
+            </interceptor-stack>
+        </interceptors>
+
+        <!-- Login Actions -->
+        <action name="showLogin" class="com.sample.struts.action.LoginAction" method="showLogin">
+            <result>/jsp/login.jsp</result>
+        </action>
+
+        <action name="login" class="com.sample.struts.action.LoginAction" method="login">
+            <result name="success" type="redirectAction">listEmployees</result>
+            <result name="input">/jsp/login.jsp</result>
+        </action>
+
+        <action name="logout" class="com.sample.struts.action.LoginAction" method="logout">
+            <result name="success" type="redirectAction">showLogin</result>
+        </action>
+
+        <!-- Employee Actions -->
+        <action name="listEmployees" class="com.sample.struts.action.EmployeeAction" method="list">
+            <result>/jsp/employee-list.jsp</result>
+        </action>
+
+        <action name="viewEmployee" class="com.sample.struts.action.EmployeeAction" method="view">
+            <result>/jsp/employee-view.jsp</result>
+            <result name="error">/jsp/error.jsp</result>
+        </action>
+
+        <action name="editEmployee" class="com.sample.struts.action.EmployeeAction" method="edit">
+            <result>/jsp/employee-form.jsp</result>
+            <result name="error">/jsp/error.jsp</result>
+        </action>
+
+        <action name="newEmployee" class="com.sample.struts.action.EmployeeAction" method="edit">
+            <result>/jsp/employee-form.jsp</result>
+        </action>
+
+        <action name="saveEmployee" class="com.sample.struts.action.EmployeeAction" method="save">
+            <result name="success" type="redirectAction">listEmployees</result>
+            <result name="input">/jsp/employee-form.jsp</result>
+        </action>
+
+        <action name="deleteEmployee" class="com.sample.struts.action.EmployeeAction" method="delete">
+            <result name="success" type="redirectAction">listEmployees</result>
+            <result name="error">/jsp/error.jsp</result>
+        </action>
+    </package>
+</struts>

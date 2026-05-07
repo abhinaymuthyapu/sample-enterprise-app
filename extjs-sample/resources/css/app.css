@@ -1,0 +1,71 @@
+/* ExtJS Sample Application Styles */
+
+.app-header {
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.app-header h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 600;
+    color: #ecf0f1;
+}
+
+.app-header .subtitle {
+    font-size: 14px;
+    color: #95a5a6;
+}
+
+/* Icon classes for toolbar buttons */
+.icon-add {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill="%23333" d="M8 2a1 1 0 011 1v4h4a1 1 0 010 2H9v4a1 1 0 01-2 0V9H3a1 1 0 010-2h4V3a1 1 0 011-1z"/></svg>') !important;
+}
+
+.icon-edit {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill="%233498db" d="M12.146.854a.5.5 0 01.708 0l2.292 2.292a.5.5 0 010 .708L5.854 13.146a.5.5 0 01-.233.131l-4 1a.5.5 0 01-.616-.616l1-4a.5.5 0 01.131-.233L12.146.854z"/></svg>') !important;
+}
+
+.icon-delete {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill="%23e74c3c" d="M5.5 5.5A.5.5 0 016 6v6a.5.5 0 01-1 0V6a.5.5 0 01.5-.5zm2.5 0a.5.5 0 01.5.5v6a.5.5 0 01-1 0V6a.5.5 0 01.5-.5zm3 .5a.5.5 0 00-1 0v6a.5.5 0 001 0V6z"/><path fill="%23e74c3c" fill-rule="evenodd" d="M14.5 3a1 1 0 01-1 1H13v9a2 2 0 01-2 2H5a2 2 0 01-2-2V4h-.5a1 1 0 01-1-1V2a1 1 0 011-1H5a1 1 0 011-1h4a1 1 0 011 1h2.5a1 1 0 011 1v1z"/></svg>') !important;
+}
+
+.icon-refresh {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill="%23333" d="M8 3a5 5 0 104.546 2.914.5.5 0 01.908-.418A6 6 0 118 2v1z"/><path fill="%23333" d="M8 4.466V.534a.25.25 0 01.41-.192l2.36 1.966a.25.25 0 010 .384L8.41 4.658A.25.25 0 018 4.466z"/></svg>') !important;
+}
+
+/* Employee detail panel styles */
+.employee-detail {
+    padding: 10px;
+}
+
+.employee-detail .detail-field {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.employee-detail .detail-field:last-child {
+    border-bottom: none;
+}
+
+.employee-detail .detail-label {
+    font-weight: bold;
+    color: #555;
+    display: inline-block;
+    width: 120px;
+}
+
+.employee-detail .detail-value {
+    color: #333;
+}
+
+.employee-detail .detail-value a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+.employee-detail .detail-value a:hover {
+    text-decoration: underline;
+}
